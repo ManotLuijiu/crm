@@ -1,4 +1,4 @@
-name: Auto Merge Develop Into Version-15
+name: Auto Merge Develop Into Version-16
 
 on:
     push:
@@ -24,9 +24,9 @@ jobs:
                   git config user.name "GitHub Actions"
                   git config user.email "actions@github.com"
 
-            - name: Merge develop → version-15
+            - name: Merge develop → version-16
               run: |
                   git fetch origin
-                  git checkout version-15
+                  git checkout version-16
                   git merge origin/develop --no-edit
-                  git push origin version-15
+                  git push origin version-16
